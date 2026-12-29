@@ -18,9 +18,9 @@ function MyApp({ Component, pageProps }) {
       <NextSeo
         title="Age Calculator - Calculate Your Exact Age in Years, Months & Days"
         description="Free online age calculator tool. Find out exactly how old you are in years, months, and days. Perfect for birthday calculations, age verification, and more. Fast, accurate, and mobile-friendly."
-        canonical="https://yourwebsite.com/age-calculator" // Replace with your actual canonical URL
+        canonical="https://codewith-swapnil.github.io/age-calculator-app/"
         openGraph={{
-          url: 'https://yourwebsite.com/age-calculator',
+          url: 'https://codewith-swapnil.github.io/age-calculator-app/',
           title: 'Free Online Age Calculator | Calculate Your Exact Age',
           description: 'Find out exactly how old you are in years, months, and days with our free age calculator tool.',
           images: [

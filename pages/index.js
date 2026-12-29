@@ -124,7 +124,7 @@ export default function HomePage() {
       <NextSeo
         title="Age Calculator - Calculate Your Exact Age in Years, Months & Days"
         description="Free online age calculator tool. Find out exactly how old you are in years, months, and days. Perfect for birthday calculations, age verification, and more. Fast, accurate, and mobile-friendly."
-        canonical="https://yourwebsite.com/age-calculator" // Replace with your actual URL
+        canonical="https://codewith-swapnil.github.io/age-calculator-app/"
       />
 
       <MessageBox message={message} type={messageType} show={showMessage} />
@@ -155,6 +155,7 @@ export default function HomePage() {
             type="date"
             id="dob"
             ref={dobInputRef}
+            style={{ scrollMarginTop: '8rem' }} // Keeps the field clear of the sticky header when linked to
             value={dob}
             onChange={(e) => setDob(e.target.value)}
             onKeyPress={(e) => { if (e.key === 'Enter') calculateAge(); }}
@@ -240,12 +241,24 @@ export default function HomePage() {
               strict age cut-offs, making precise age calculation essential.</li>
             <li>**Personal Milestones:** Want to know exactly how many days old you are? Or how
               many days until your next big birthday? Our tool makes it easy to track these personal
-              milestones.</li>
+              milestones. For a party invitation or gift tag, you can also <a href="https://wishqr.com/" target="_blank" rel="noopener" className="text-blue-600 underline hover:text-blue-800">create a birthday QR code</a> that opens a personal greeting when scanned.</li>
             <li>**Legal Purposes:** For contracts, wills, or other legal agreements, the exact age
               of individuals involved can be a critical detail.</li>
           </ul>
           <p className="text-sm sm:text-base">Our age calculator simplifies these needs, providing you with **quick and verified age
             details** whenever you need them.</p>
+        </div>
+
+        <hr className="my-8 border-gray-300" />
+
+        <div className="mt-6 text-gray-700 text-sm px-2">
+          <h2 className="font-bold text-lg mb-3 text-blue-800">Turn a Birthday Milestone into a Surprise</h2>
+          <p className="mb-3 text-sm sm:text-base">
+            Is someone close to you about to turn 18, 30 or 50? Use the <a href="#dob" className="text-blue-600 underline hover:text-blue-800">age calculator</a> to
+            confirm the milestone, then mark it with something more personal than a standard text message. With
+            WishQR, our sister site, you can <a href="https://wishqr.com/" target="_blank" rel="noopener" className="text-blue-600 underline hover:text-blue-800">create a personalized birthday website</a> with
+            your own photos, message and animations, then share it as a link or a QR code.
+          </p>
         </div>
 
         <hr className="my-8 border-gray-300" />
@@ -285,6 +298,13 @@ export default function HomePage() {
               <p className="text-sm sm:text-base">A: The calculator will display an error message if you select a future date, as a date of
                 birth cannot be in the future. Please ensure you select a date from the past or today's
                 date.</p>
+            </div>
+            <div>
+              <h3 className="font-semibold text-base text-blue-700 mb-1">Q: How can I send a birthday greeting to someone
+                far away?</h3>
+              <p className="text-sm sm:text-base">A: A digital greeting arrives instantly, wherever they live. You
+                can <a href="https://wishqr.com/" target="_blank" rel="noopener" className="text-blue-600 underline hover:text-blue-800">send personalized birthday wishes online</a> through
+                WishQR by adding a message and photos, then sharing the link on WhatsApp or any other chat app.</p>
             </div>
           </div>
         </div>
