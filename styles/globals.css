@@ -5,12 +5,9 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Custom fonts for better aesthetics */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@700;800&display=swap');
 
 /* Apply global font and body background */
 body {
-  font-family: 'Inter', sans-serif;
   /* Tailwind handles background color, min-height, margin via Layout.js */
   /* Remove display: flex, justify-content, align-items from here. They conflict with Layout.js */
   /* Remove padding from here; use padding on main/container elements instead */

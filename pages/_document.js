@@ -1,12 +1,13 @@
-// pages/_document.js
 import { Html, Head, Main, NextScript } from 'next/document';
+import { BASE_PATH } from '../lib/site';
 
 export default function Document() {
   return (
-    <Html>
+    <Html lang="en">
       <Head>
-        {/* Tailwind CSS CDN */}
-        <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+        <link rel="icon" href={`${BASE_PATH}/favicon.ico`} />
+        <link rel="apple-touch-icon" href={`${BASE_PATH}/apple-touch-icon.png`} />
+        <meta name="theme-color" content="#1d4ed8" />
       </Head>
       <body>
         <Main />
